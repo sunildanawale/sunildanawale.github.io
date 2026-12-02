@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sunildanawale.github.io/Mahabaleshwartaxi/sitemap.xml
+Sitemap: https://sunildanawale.github.io/Mahabaleshwartaxi/sitemap-main.xml
